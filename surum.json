@@ -1,5 +1,5 @@
 {
-  "surum": "2.2.2",
-  "indirme_url": "https://raw.githubusercontent.com/wwwsukruaktas-netizen/sukruaktas/refs/heads/main/ESinavGorevTakip-2.2.2.exe",
-  "not": "Hata duzeltmeleri ve performans iyilestirmeleri"
+    "surum":  "2.2.3",
+    "indirme_url":  "https://raw.githubusercontent.com/wwwsukruaktas-netizen/sukruaktas/refs/heads/main/ESinavGorevTakip.exe",
+    "not":  "Otomatik yuklenen v2.2.3 surumu"
 }
